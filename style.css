@@ -1,0 +1,44 @@
+html {
+    scroll-behavior: smooth;
+}
+
+.hero-bg {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+}
+
+.product-card {
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.testimonial {
+    background-color: #2a5298;
+    color: white;
+    padding: 4rem 1rem;
+}
+
+.footer-custom {
+    background-color: #222;
+    color: white;
+    padding: 1.5rem;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media screen and (max-width: 768px) {
+
+    .hero .title {
+        font-size: 2rem;
+    }
+
+    .hero .subtitle {
+        font-size: 1rem;
+    }
+
+}
